@@ -19,5 +19,5 @@ inputs:
     required: false
     default: 'false'
 runs:
-  using: 'node24'
+  using: 'node26'
   main: 'dist/index.js'
